@@ -11,44 +11,44 @@
 
 | 目标 | 建议顺序 |
 |---|---|
-| 第一次使用 | [01 产品概览](/tktogether/migrator/wiki/01-overview) → [02 安装与构建](/tktogether/migrator/wiki/02-install) → [03 快速开始](/tktogether/migrator/wiki/03-quickstart) |
-| 选择迁移方式 | [04 迁移模式](/tktogether/migrator/wiki/04-modes) → [09 传输与一致性](/tktogether/migrator/wiki/09-transfer-and-consistency) |
-| 审核迁移计划 | [05 阶段与执行流程](/tktogether/migrator/wiki/05-stages) → [07 计划文件](/tktogether/migrator/wiki/07-plan-file) |
-| 查询命令行参数 | [06 选项参考](/tktogether/migrator/wiki/06-options) |
-| 处理网络与固件 | [08 网络与固件](/tktogether/migrator/wiki/08-network-and-firmware) |
-| 验收与切换 | [10 验证与验收](/tktogether/migrator/wiki/10-verify-and-acceptance) |
-| 排查故障 | [11 故障排查](/tktogether/migrator/wiki/11-troubleshooting) → [12 常见问题](/tktogether/migrator/wiki/12-faq) |
-| 安全与合规评审 | [13 安全与信任边界](/tktogether/migrator/wiki/13-security) → [14 许可与再分发政策](/tktogether/migrator/wiki/14-license) |
-| 参与开发与测试 | [维护者文档](/tktogether/migrator/wiki/maintainers/index) |
+| 第一次使用 | [01 产品概览](/tktogether/migrator/wiki/01-产品概览) → [02 安装与构建](/tktogether/migrator/wiki/02-安装与构建) → [03 快速开始](/tktogether/migrator/wiki/03-快速开始) |
+| 选择迁移方式 | [04 迁移模式](/tktogether/migrator/wiki/04-迁移模式) → [09 传输与一致性](/tktogether/migrator/wiki/09-传输与一致性) |
+| 审核迁移计划 | [05 阶段与执行流程](/tktogether/migrator/wiki/05-阶段与执行流程) → [07 计划文件](/tktogether/migrator/wiki/07-计划文件) |
+| 查询命令行参数 | [06 选项参考](/tktogether/migrator/wiki/06-选项参考) |
+| 处理网络与固件 | [08 网络与固件](/tktogether/migrator/wiki/08-网络与固件) |
+| 验收与切换 | [10 验证与验收](/tktogether/migrator/wiki/10-验证与验收) |
+| 排查故障 | [11 故障排查](/tktogether/migrator/wiki/11-故障排查) → [12 常见问题](/tktogether/migrator/wiki/12-常见问题) |
+| 安全与合规评审 | [13 安全与信任边界](/tktogether/migrator/wiki/13-安全与信任边界) → [14 许可与再分发政策](/tktogether/migrator/wiki/14-许可与再分发政策) |
+| 参与开发与测试 | [维护者文档](/tktogether/migrator/wiki/维护者-索引) |
 
 ## 页面索引
 
 ### 用户文档
 
-1. [产品概览](/tktogether/migrator/wiki/01-overview)：能力、边界、支持范围与术语。
-2. [安装与构建](/tktogether/migrator/wiki/02-install)：从源码安装、从发布包安装、构建 agent 与 Live。
-3. [快速开始](/tktogether/migrator/wiki/03-quickstart)：在线、离线与中继三种场景的操作步骤。
-4. [迁移模式](/tktogether/migrator/wiki/04-modes)：在线、离线、中继的差异、冻结语义与选择依据。
-5. [阶段与执行流程](/tktogether/migrator/wiki/05-stages)：阶段划分、幂等性、退出码、日志与清理。
-6. [选项参考](/tktogether/migrator/wiki/06-options)：全部 `-o` 键、默认值、适用模式与限制。
-7. [计划文件](/tktogether/migrator/wiki/07-plan-file)：计划文件的节、字段、校验规则与编辑方法。
-8. [网络与固件](/tktogether/migrator/wiki/08-network-and-firmware)：网卡命名、MAC、IP 配置、BIOS/UEFI 与 Secure Boot。
-9. [传输与一致性](/tktogether/migrator/wiki/09-transfer-and-consistency)：块级/文件级复制、在线增量、冻结与预检。
-10. [验证与验收](/tktogether/migrator/wiki/10-verify-and-acceptance)：验证项、试启动、切换模式与验收清单。
-11. [故障排查](/tktogether/migrator/wiki/11-troubleshooting)：按症状定位原因与处理步骤。
-12. [常见问题](/tktogether/migrator/wiki/12-faq)：能力边界、停机、容量、回滚与恢复。
-13. [安全与信任边界](/tktogether/migrator/wiki/13-security)：源主机只读承诺、密钥、中继、日志与发布物。
-14. [许可与再分发政策](/tktogether/migrator/wiki/14-license)：上游 MIT 材料、本项目新增部分的专有许可、允许与禁止的行为。
+1. [产品概览](/tktogether/migrator/wiki/01-产品概览)：能力、边界、支持范围与术语。
+2. [安装与构建](/tktogether/migrator/wiki/02-安装与构建)：从源码安装、从发布包安装、构建 agent 与 Live。
+3. [快速开始](/tktogether/migrator/wiki/03-快速开始)：在线、离线与中继三种场景的操作步骤。
+4. [迁移模式](/tktogether/migrator/wiki/04-迁移模式)：在线、离线、中继的差异、冻结语义与选择依据。
+5. [阶段与执行流程](/tktogether/migrator/wiki/05-阶段与执行流程)：阶段划分、幂等性、退出码、日志与清理。
+6. [选项参考](/tktogether/migrator/wiki/06-选项参考)：全部 `-o` 键、默认值、适用模式与限制。
+7. [计划文件](/tktogether/migrator/wiki/07-计划文件)：计划文件的节、字段、校验规则与编辑方法。
+8. [网络与固件](/tktogether/migrator/wiki/08-网络与固件)：网卡命名、MAC、IP 配置、BIOS/UEFI 与 Secure Boot。
+9. [传输与一致性](/tktogether/migrator/wiki/09-传输与一致性)：块级/文件级复制、在线增量、冻结与预检。
+10. [验证与验收](/tktogether/migrator/wiki/10-验证与验收)：验证项、试启动、切换模式与验收清单。
+11. [故障排查](/tktogether/migrator/wiki/11-故障排查)：按症状定位原因与处理步骤。
+12. [常见问题](/tktogether/migrator/wiki/12-常见问题)：能力边界、停机、容量、回滚与恢复。
+13. [安全与信任边界](/tktogether/migrator/wiki/13-安全与信任边界)：源主机只读承诺、密钥、中继、日志与发布物。
+14. [许可与再分发政策](/tktogether/migrator/wiki/14-许可与再分发政策)：上游 MIT 材料、本项目新增部分的专有许可、允许与禁止的行为。
 
 ### 维护者文档
 
-- [维护者文档索引](/tktogether/migrator/wiki/maintainers/index)
-- [代码结构与数据流](/tktogether/migrator/wiki/maintainers/architecture)
-- [清单记录格式](/tktogether/migrator/wiki/maintainers/inventory-format)
-- [QEMU 实验台](/tktogether/migrator/wiki/maintainers/rig)
-- [迁移 Live 构建](/tktogether/migrator/wiki/maintainers/live-build)
-- [测试体系](/tktogether/migrator/wiki/maintainers/testing)
-- [发布与安装布局](/tktogether/migrator/wiki/maintainers/release)
+- [维护者文档索引](/tktogether/migrator/wiki/维护者-索引)
+- [代码结构与数据流](/tktogether/migrator/wiki/维护者-代码结构)
+- [清单记录格式](/tktogether/migrator/wiki/维护者-清单格式)
+- [QEMU 实验台](/tktogether/migrator/wiki/维护者-实验台)
+- [迁移 Live 构建](/tktogether/migrator/wiki/维护者-Live构建)
+- [测试体系](/tktogether/migrator/wiki/维护者-测试体系)
+- [发布与安装布局](/tktogether/migrator/wiki/维护者-发布与安装布局)
 
 ## 图示索引
 
@@ -76,18 +76,18 @@ Mermaid 图直接写在页面中，支持 GitHub、GitLab 与部分 Markdown 渲
 
 | 页面 | 内容 |
 |---|---|
-| [03 快速开始](/tktogether/migrator/wiki/03-quickstart) | 场景选择 |
-| [05 阶段与执行流程](/tktogether/migrator/wiki/05-stages) | 阶段状态与重试 |
-| [06 选项参考](/tktogether/migrator/wiki/06-options) | 选项分组 |
-| [09 传输与一致性](/tktogether/migrator/wiki/09-transfer-and-consistency) | 复制方式选择、收敛循环 |
-| [11 故障排查](/tktogether/migrator/wiki/11-troubleshooting) | 退出码与阶段分流 |
-| [13 安全与信任边界](/tktogether/migrator/wiki/13-security) | 控制、数据与切换通道 |
-| [14 许可与再分发政策](/tktogether/migrator/wiki/14-license) | 许可范围 |
-| [维护者：代码结构](/tktogether/migrator/wiki/maintainers/architecture) | 数据流、agent 时序 |
-| [维护者：清单格式](/tktogether/migrator/wiki/maintainers/inventory-format) | 记录关系 |
-| [维护者：实验台](/tktogether/migrator/wiki/maintainers/rig) | 运行时序 |
-| [维护者：测试](/tktogether/migrator/wiki/maintainers/testing) | 测试流程 |
-| [维护者：发布](/tktogether/migrator/wiki/maintainers/release) | 发布流程 |
+| [03 快速开始](/tktogether/migrator/wiki/03-快速开始) | 场景选择 |
+| [05 阶段与执行流程](/tktogether/migrator/wiki/05-阶段与执行流程) | 阶段状态与重试 |
+| [06 选项参考](/tktogether/migrator/wiki/06-选项参考) | 选项分组 |
+| [09 传输与一致性](/tktogether/migrator/wiki/09-传输与一致性) | 复制方式选择、收敛循环 |
+| [11 故障排查](/tktogether/migrator/wiki/11-故障排查) | 退出码与阶段分流 |
+| [13 安全与信任边界](/tktogether/migrator/wiki/13-安全与信任边界) | 控制、数据与切换通道 |
+| [14 许可与再分发政策](/tktogether/migrator/wiki/14-许可与再分发政策) | 许可范围 |
+| [维护者：代码结构](/tktogether/migrator/wiki/维护者-代码结构) | 数据流、agent 时序 |
+| [维护者：清单格式](/tktogether/migrator/wiki/维护者-清单格式) | 记录关系 |
+| [维护者：实验台](/tktogether/migrator/wiki/维护者-实验台) | 运行时序 |
+| [维护者：测试](/tktogether/migrator/wiki/维护者-测试体系) | 测试流程 |
+| [维护者：发布](/tktogether/migrator/wiki/维护者-发布与安装布局) | 发布流程 |
 
 ## 文档约定
 
@@ -95,7 +95,7 @@ Mermaid 图直接写在页面中，支持 GitHub、GitLab 与部分 Markdown 渲
 - “迁移 Live”指带有 `/etc/migrator-live-release` 标记的完整迁移环境；基础 Live（仅有 busybox）不满足要求。
 - 命令示例中的主机名、设备名、路径均为占位值，执行前应替换为实际值。
 - 选项写作 `-o key=value`；表中的键名带等号，便于与命令行对照。
-- 退出码以 [05 阶段与执行流程](/tktogether/migrator/wiki/05-stages) 中的表为准。
+- 退出码以 [05 阶段与执行流程](/tktogether/migrator/wiki/05-阶段与执行流程) 中的表为准。
 - 文中的“块级复制”指按文件系统镜像传输；“文件级复制”指按目录树传输。
 
 ## 文档维护
@@ -103,8 +103,8 @@ Mermaid 图直接写在页面中，支持 GitHub、GitLab 与部分 Markdown 渲
 修改选项、阶段或计划格式时，应同时更新：
 
 - `bin/migrator` 的使用说明；
-- [06 选项参考](/tktogether/migrator/wiki/06-options)；
-- [07 计划文件](/tktogether/migrator/wiki/07-plan-file)（涉及计划格式时）；
+- [06 选项参考](/tktogether/migrator/wiki/06-选项参考)；
+- [07 计划文件](/tktogether/migrator/wiki/07-计划文件)（涉及计划格式时）；
 - 维护者文档中的测试与构建说明（涉及流程时）。
 
 `tests/cases/options.sh` 会检查 `-h` 是否覆盖全部选项；若仓库中存在 `docs/migrator.md`，还会检查该文件是否覆盖全部选项。当前文档以 `docs/wiki/` 为准，因此该检查在缺少 `docs/migrator.md` 时跳过。

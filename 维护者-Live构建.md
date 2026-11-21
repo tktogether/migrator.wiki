@@ -215,6 +215,6 @@ findmnt -S /dev/sda >/dev/null && echo "target disk still mounted"
 
 ## 相关文档
 
-- [QEMU 实验台](/tktogether/migrator/wiki/maintainers/rig)
-- [测试体系](/tktogether/migrator/wiki/maintainers/testing)
-- [发布与安装布局](/tktogether/migrator/wiki/maintainers/release)
+- [QEMU 实验台](/tktogether/migrator/wiki/维护者-实验台)
+- [测试体系](/tktogether/migrator/wiki/维护者-测试体系)
+- [发布与安装布局](/tktogether/migrator/wiki/维护者-发布与安装布局)
