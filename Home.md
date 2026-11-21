@@ -38,7 +38,7 @@
 11. [故障排查](/tktogether/migrator/wiki/11-故障排查)：按症状定位原因与处理步骤。
 12. [常见问题](/tktogether/migrator/wiki/12-常见问题)：能力边界、停机、容量、回滚与恢复。
 13. [安全与信任边界](/tktogether/migrator/wiki/13-安全与信任边界)：源主机只读承诺、密钥、中继、日志与发布物。
-14. [许可与再分发政策](/tktogether/migrator/wiki/14-许可与再分发政策)：上游 MIT 材料、本项目新增部分的专有许可、允许与禁止的行为。
+14. [许可与再分发政策](/tktogether/migrator/wiki/14-许可与再分发政策)：上游 MIT 材料、整体 GPL-3.0-or-later、可以做的与分发时的条件。
 
 ### 维护者文档
 
