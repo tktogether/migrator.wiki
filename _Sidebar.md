@@ -21,7 +21,7 @@
 - [代码结构与数据流](/tktogether/migrator/wiki/维护者-代码结构)
 - [清单记录格式](/tktogether/migrator/wiki/维护者-清单格式)
 - [QEMU 实验台](/tktogether/migrator/wiki/维护者-实验台)
-- [迁移 Live 构建](/tktogether/migrator/wiki/维护者-Live构建)
+- [迁移 Live 构建](/tktogether/migrator/wiki/维护者-Live-构建)
 - [测试体系](/tktogether/migrator/wiki/维护者-测试体系)
 - [发布与安装布局](/tktogether/migrator/wiki/维护者-发布与安装布局)
 
